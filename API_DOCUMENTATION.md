@@ -2,6 +2,8 @@
 
 ## Autenticação
 
+Se importada a base padrão, todo usuário irá conter as senha "senha@123".
+
 ### Login
 
 **POST** `/api/user/auth/login`
